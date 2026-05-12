@@ -1,0 +1,9 @@
+{
+    "filename": "bad-deployment.yaml",
+    "issues": [
+        "Container app is running as privileged",
+        "Container app has no CPU/memory limits",
+        "Container app is using latest image tag"
+    ],
+    "risk_score": 60
+}
